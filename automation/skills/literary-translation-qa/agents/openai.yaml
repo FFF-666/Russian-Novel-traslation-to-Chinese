@@ -1,0 +1,4 @@
+interface:
+  display_name: "Literary Translation QA"
+  short_description: "Review, polish, and quality-check literary translation output."
+  default_prompt: "Use $literary-translation-qa to review and improve literary translation quality."

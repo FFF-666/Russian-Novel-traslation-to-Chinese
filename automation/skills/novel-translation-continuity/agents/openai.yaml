@@ -1,0 +1,4 @@
+interface:
+  display_name: "Novel Translation Continuity"
+  short_description: "Keep long-form translation terms, progress, and continuity stable."
+  default_prompt: "Use $novel-translation-continuity to continue a long novel translation consistently."

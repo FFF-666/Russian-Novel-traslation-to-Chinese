@@ -1,0 +1,11 @@
+{
+  "timezone": "Australia/Sydney",
+  "rules": [
+    {
+      "freq": "hourly",
+      "interval": 1,
+      "minute": 0
+    }
+  ],
+  "prompt": "继续处理仓库 documents/original/Промка_俄文原著.pdf 的中文翻译任务。运行开始时读取 automation/memory/translation-glossary.md、automation/memory/style-notes.md、automation/memory/progress-log.md、automation/memory/completed-sections.md 和 automation/memory/resume-anchor.md；如果文件不存在，先初始化再继续。根据最近的进度和续译锚点定位下一段；除非遇到 OCR 不可读、章节边界无法判断、缺页、页序明显错误或正文冲突，否则持续推进到下一个自然检查点。每轮更新术语表、文风说明、完成范围、精确续译锚点和阶段译稿。阶段 DOCX 保存到 documents/stages/，最终译文保存到 documents/translation/。"
+}
